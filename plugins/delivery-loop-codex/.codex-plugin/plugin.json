@@ -1,0 +1,14 @@
+{
+  "name": "delivery-loop",
+  "version": "0.6.0",
+  "description": "Challenge architecture choices and cross-check staged or committed changes with Claude Code from Codex.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Delivery Loop",
+    "shortDescription": "Architecture debate and independent diff review with Claude",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "Use Claude Peer Loop to challenge this architecture and check the evidence."
+    ]
+  }
+}

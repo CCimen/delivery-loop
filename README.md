@@ -1,5 +1,9 @@
 # delivery-loop
 
+For Codex-led architecture debates and staged or pre-push reviews with Claude Code, see [Delivery Loop for Codex](plugins/delivery-loop-codex/README.md). The two hosts have separate marketplaces and version numbers.
+
+## Delivery Loop for Claude Code
+
 A Claude Code plugin for leading software work that runs as several deliveries at once. A leader session writes briefs, hands them to builders, runs independent reviewers on a frozen commit, judges every finding by ID, and merges only behind a filled gate receipt. The queue lives on a durable board (`br`), not in the conversation, so any new session can pick up where the last one stopped.
 
 This repository is a plugin marketplace named `delivery-loop` with one plugin, also named `delivery-loop`.
